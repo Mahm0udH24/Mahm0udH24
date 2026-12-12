@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Mahmoud Hamdy
 
-<!--
-**Mahm0udH24/Mahm0udH24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Project Manager** · 15+ years delivering enterprise applications and infrastructure projects
+across Egypt.
 
-Here are some ideas to get you started:
+I run technical delivery end to end: requirements, vendors, timelines, risk and go-live. I build
+software in my own time to stay close to the engineering side of the job.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Portfolio project**
+
+- [FreshCart](https://mahm0udh24.github.io/E-commerce/) — an e-commerce store front built with
+  Angular 20, TypeScript and Tailwind CSS: catalogue, search, cart and checkout, talking to a live
+  REST API. Live demo and full source in the repository.
+
+**Find me**
+
+- LinkedIn: <!-- TODO: add your LinkedIn profile URL here -->
